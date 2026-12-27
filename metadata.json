@@ -1,0 +1,6 @@
+{
+  "name": "CineMatch",
+  "description": "AI-Powered Movie Recommendation System using Content-Based Filtering (TF-IDF & Cosine Similarity) and SQLite personalization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
